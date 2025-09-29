@@ -1,0 +1,15 @@
+.contLogin{
+    margin-top: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.formLogin{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    gap: 20px;
+}

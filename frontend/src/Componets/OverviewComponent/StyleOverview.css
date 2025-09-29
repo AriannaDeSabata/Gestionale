@@ -1,0 +1,104 @@
+.pipelite > div > div{
+    height: 200px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.pipelite >div > div h6{
+    font-size: 1.5em;
+}
+.pipelite >div > div span{
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.pending{
+    background-color: rgba(255, 166, 0, 0.521);
+}
+.inProgress{
+    background-color: rgba(18, 168, 238, 0.514);
+}
+
+.completed{
+    background-color: rgba(8, 177, 8, 0.562);
+}
+
+.archived{
+    background-color: rgba(255, 0, 0, 0.479);
+}
+
+
+.subTitle{
+    width: 100%;
+    border-bottom: 0.5px solid rgba(109, 109, 109, 0.486);
+    margin-top: 30px;
+    padding-bottom: 5px;
+}
+.contInputSearch{
+    display: flex;
+    gap: 30px;
+    align-items: baseline;
+}
+.contInputSearch h5{
+    margin: 0;
+}
+.formSearch{
+    width: 500px;
+
+}
+.formSearch .form-control{
+    background-color: transparent;
+    border: 0.5px solid rgba(0, 0, 0, 0.404);
+}
+.overviewProjects.table>:not(caption)>*>*{
+    background-color: transparent;
+}
+.table td{
+    vertical-align: middle;
+}
+
+.table td:nth-child(1),.table th:nth-child(1){
+    background-color: rgba(255, 255, 255, 0.432);
+
+}
+
+.st{
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.statusPending {
+    color: rgb(255, 166, 0);
+}
+
+.statusInProgress {
+    color: rgb(18, 168, 238);
+}
+
+.statusCompleted{
+    color: rgb(8, 177, 8);
+}
+.statusArchived {
+    color: rgb(255, 0, 0);
+}
+
+.detailsProgress{
+    height: 300px;
+    border: 3px solid #fff;
+    padding: 15px;
+    border-radius: 20px;
+}
+ul{
+    padding: 0;
+}
+li{
+    list-style: none;
+    margin: 15px 0 10px 0;
+    border: 3px solid rgb(255, 255, 255) ;
+    border-top: none;
+    border-right: none;
+    border-radius: 20px;
+    padding-left: 20px;
+}
